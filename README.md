@@ -65,7 +65,7 @@ The [API and MCP plan](https://recordwirehq.com/#pricing) includes every covered
 **$199/month or $1,990/year**. The 7-day free trial requires a card.
 
 The [weekly CSV digest](https://recordwirehq.com/digest) costs **$19/month per state**.
-Get last week's new companies by email right away, then a new file every Monday.
+Download last week's file right away, then get a new one by email every Monday.
 
 ## Contact
 
